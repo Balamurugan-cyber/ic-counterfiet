@@ -1,0 +1,8 @@
+2025-09-27 11:14:19,618 - INFO - Initializing models...
+2025-09-27 11:14:19,619 - ERROR - YOLO model not found at yolov8n.pt
+2025-09-27 11:14:19,620 - ERROR - Error loading models: YOLO model not found at yolov8n.pt
+Traceback (most recent call last):
+  File "C:\Users\balam\OneDrive\Desktop\ic detection\backend\yolo_api.py", line 31, in <module>
+    raise FileNotFoundError(f"YOLO model not found at {yolo_path}")
+FileNotFoundError: YOLO model not found at yolov8n.pt
+
